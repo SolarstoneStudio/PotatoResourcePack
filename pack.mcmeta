@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "土豆服务器轻量语言与物品资源包 · Potato Server Pack",
+    "pack_format": 34,
+    "supported_formats": [34, 120],
+    "min_format": 34,
+    "max_format": 120
+  }
+}
