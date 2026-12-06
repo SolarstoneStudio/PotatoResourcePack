@@ -1,12 +1,13 @@
 {
+  "credit": "Made with Blockbench MCP for Potato",
   "parent": "minecraft:block/cube",
   "textures": {
+    "particle": "potato:block/m_kit_front",
     "north": "potato:block/m_kit_front",
     "south": "potato:block/m_kit_side",
     "east": "potato:block/m_kit_side",
     "west": "potato:block/m_kit_side",
     "up": "potato:block/m_kit_top",
-    "down": "potato:block/m_kit_side",
-    "particle": "potato:block/m_kit_front"
+    "down": "potato:block/m_kit_bottom"
   }
 }
