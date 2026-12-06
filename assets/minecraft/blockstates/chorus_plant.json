@@ -1,0 +1,455 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "up": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/chorus_plant_side",
+        "x": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "down": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/chorus_plant_side",
+        "x": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "down": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/chorus_plant_noside",
+          "weight": 2,
+          "x": 270,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside1",
+          "x": 270,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside2",
+          "x": 270,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside3",
+          "x": 270,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "down": "false"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/chorus_plant_noside1",
+          "x": 90,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside2",
+          "x": 90,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside3",
+          "x": 90,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside",
+          "weight": 2,
+          "x": 90,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "up": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/chorus_plant_side"
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "up": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/chorus_plant_noside",
+          "weight": 2
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside1"
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside2"
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "up": "false",
+        "down": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/chorus_plant_side"
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "up": "false",
+        "down": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/chorus_plant_noside",
+          "weight": 2
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside1"
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside2"
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "true",
+        "up": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/chorus_plant_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "false",
+        "up": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/chorus_plant_noside1",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside2",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside3",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside",
+          "weight": 2,
+          "y": 90,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "true",
+        "up": "false",
+        "down": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/chorus_plant_side",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "false",
+        "up": "false",
+        "down": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/chorus_plant_noside1",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside2",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside3",
+          "y": 90,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside",
+          "weight": 2,
+          "y": 90,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true",
+        "up": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/chorus_plant_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "up": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/chorus_plant_noside2",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside3",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside",
+          "weight": 2,
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside1",
+          "y": 180,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true",
+        "up": "false",
+        "down": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/chorus_plant_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "up": "false",
+        "down": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/chorus_plant_noside2",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside3",
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside",
+          "weight": 2,
+          "y": 180,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside1",
+          "y": 180,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "west": "true",
+        "up": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/chorus_plant_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "false",
+        "up": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/chorus_plant_noside3",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside",
+          "weight": 2,
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside1",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside2",
+          "y": 270,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "west": "true",
+        "up": "false",
+        "down": "true"
+      },
+      "apply": {
+        "model": "minecraft:block/chorus_plant_side",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "false",
+        "up": "false",
+        "down": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/chorus_plant_noside3",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside",
+          "weight": 2,
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside1",
+          "y": 270,
+          "uvlock": true
+        },
+        {
+          "model": "minecraft:block/chorus_plant_noside2",
+          "y": 270,
+          "uvlock": true
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "down": "false",
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false"
+      },
+      "apply": {
+        "model": "potato:block/machine_preserves_jar"
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "down": "false",
+        "north": "true",
+        "east": "true",
+        "south": "true",
+        "west": "true"
+      },
+      "apply": {
+        "model": "potato:block/machine_fish_pond"
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "down": "false",
+        "north": "true",
+        "east": "true",
+        "south": "false",
+        "west": "false"
+      },
+      "apply": {
+        "model": "potato:block/machine_sprinkler"
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "down": "false",
+        "north": "false",
+        "east": "true",
+        "south": "true",
+        "west": "false"
+      },
+      "apply": {
+        "model": "potato:block/machine_qsprinkler"
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "down": "false",
+        "north": "false",
+        "east": "false",
+        "south": "true",
+        "west": "true"
+      },
+      "apply": {
+        "model": "potato:block/machine_isprinkler"
+      }
+    }
+  ]
+}
