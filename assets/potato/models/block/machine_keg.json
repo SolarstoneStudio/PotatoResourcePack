@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "potato:block/m_keg_front",
+    "south": "potato:block/m_keg_side",
+    "east": "potato:block/m_keg_side",
+    "west": "potato:block/m_keg_side",
+    "up": "potato:block/m_keg_top",
+    "down": "potato:block/m_keg_top",
+    "particle": "potato:block/m_keg_front"
+  }
+}

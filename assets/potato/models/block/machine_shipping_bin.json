@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "potato:block/m_bin_side",
+    "south": "potato:block/m_bin_side",
+    "east": "potato:block/m_bin_side",
+    "west": "potato:block/m_bin_side",
+    "up": "potato:block/m_bin_top",
+    "down": "potato:block/m_bin_bottom",
+    "particle": "potato:block/m_bin_side"
+  }
+}

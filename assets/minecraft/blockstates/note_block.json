@@ -1,0 +1,175 @@
+{
+  "variants": {
+    "instrument=banjo": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=basedrum": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=bass": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=bell": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=bit": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=chime": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=creeper": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=custom_head": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=didgeridoo": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=dragon": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=flute": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=guitar": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=harp": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=hat": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=iron_xylophone": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=piglin": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=pling": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=skeleton": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=snare": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=trumpet": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=trumpet_exposed": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=trumpet_oxidized": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=trumpet_weathered": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=wither_skeleton": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=xylophone": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=zombie": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=cow_bell,note=0": {
+      "model": "minecraft:block/note_block"
+    },
+    "instrument=cow_bell,note=1": {
+      "model": "potato:block/machine_shipping_bin"
+    },
+    "instrument=cow_bell,note=2": {
+      "model": "potato:block/machine_shipping_bin",
+      "y": 90
+    },
+    "instrument=cow_bell,note=3": {
+      "model": "potato:block/machine_shipping_bin",
+      "y": 180
+    },
+    "instrument=cow_bell,note=4": {
+      "model": "potato:block/machine_shipping_bin",
+      "y": 270
+    },
+    "instrument=cow_bell,note=5": {
+      "model": "potato:block/machine_keg"
+    },
+    "instrument=cow_bell,note=6": {
+      "model": "potato:block/machine_keg",
+      "y": 90
+    },
+    "instrument=cow_bell,note=7": {
+      "model": "potato:block/machine_keg",
+      "y": 180
+    },
+    "instrument=cow_bell,note=8": {
+      "model": "potato:block/machine_keg",
+      "y": 270
+    },
+    "instrument=cow_bell,note=9": {
+      "model": "potato:block/machine_cheese_press"
+    },
+    "instrument=cow_bell,note=10": {
+      "model": "potato:block/machine_cheese_press",
+      "y": 90
+    },
+    "instrument=cow_bell,note=11": {
+      "model": "potato:block/machine_cheese_press",
+      "y": 180
+    },
+    "instrument=cow_bell,note=12": {
+      "model": "potato:block/machine_cheese_press",
+      "y": 270
+    },
+    "instrument=cow_bell,note=13": {
+      "model": "potato:block/machine_bee_house"
+    },
+    "instrument=cow_bell,note=14": {
+      "model": "potato:block/machine_bee_house",
+      "y": 90
+    },
+    "instrument=cow_bell,note=15": {
+      "model": "potato:block/machine_bee_house",
+      "y": 180
+    },
+    "instrument=cow_bell,note=16": {
+      "model": "potato:block/machine_bee_house",
+      "y": 270
+    },
+    "instrument=cow_bell,note=17": {
+      "model": "potato:block/machine_kitchen"
+    },
+    "instrument=cow_bell,note=18": {
+      "model": "potato:block/machine_kitchen",
+      "y": 90
+    },
+    "instrument=cow_bell,note=19": {
+      "model": "potato:block/machine_kitchen",
+      "y": 180
+    },
+    "instrument=cow_bell,note=20": {
+      "model": "potato:block/machine_kitchen",
+      "y": 270
+    },
+    "instrument=cow_bell,note=21": {
+      "model": "potato:block/machine_seed_maker"
+    },
+    "instrument=cow_bell,note=22": {
+      "model": "potato:block/machine_seed_maker",
+      "y": 90
+    },
+    "instrument=cow_bell,note=23": {
+      "model": "potato:block/machine_seed_maker",
+      "y": 180
+    },
+    "instrument=cow_bell,note=24": {
+      "model": "potato:block/machine_seed_maker",
+      "y": 270
+    }
+  }
+}
