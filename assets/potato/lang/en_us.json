@@ -167,7 +167,7 @@
   "potato.buff.fishing": "Angler Focus (Big & Legend Fish)",
   "potato.buff.mining": "Vein Sense (Geode Drop)",
   "potato.buff.forage": "Forager Eye (Wild Finds)",
-  "potato.machine.isprinkler.name": "§d✦ Iridium Sprinkler",
+  "potato.machine.isprinkler.name": "§d✦ Stormcore Sprinkler",
   "potato.machine.isprinkler.lore": "§7Forged with Obsidian Core and Thunderstone; waters a 7×7 farmland area",
   "potato.machine.seedmaker.name": "§aSeed Maker",
   "potato.machine.seedmaker.lore": "§7Malachite-inlaid seed extractor that refines crops into coated seeds",
@@ -178,7 +178,7 @@
   "potato.curio.mine_pack.name": "§eMine Express Supply Pack",
   "potato.curio.mine_pack.lore": "§7Baili's caving kit with Gold Miner's Lunch ×2, Omni Geode ×1, Torches ×32 & Golden Apple",
   "potato.curio.mine_pack.use": "§eRight-click in main hand to unpack supplies (consumable)",
-  "potato.curio.lucky_charm.name": "§a✦ Starlight Lucky Charm",
+  "potato.curio.lucky_charm.name": "§a✦ Starstone Lucky Charm",
   "potato.curio.lucky_charm.lore": "§7A jade talisman inlaid with Starstone that brightens today's fortune",
   "potato.curio.lucky_charm.use": "§eRight-click to bless yourself today: boosts crop/fish quality & geode luck (consumable)",
   "potato.curio.trophy_potato.name": "§6§l★ Solid Gold Potato Trophy",
@@ -187,7 +187,7 @@
   "potato.curio.trophy_fish.name": "§b§l★ Ocean Angler Trophy",
   "potato.curio.trophy_fish.lore": "§7A leaping silver-blue fish sculpted from Frostheart and Starstone",
   "potato.curio.trophy_fish.use": "§7Collector Keepsake · Display in an Item Frame; first purchase grants a title",
-  "potato.curio.trophy_star.name": "§d§l✦ Valley Monument Crystal",
-  "potato.curio.trophy_star.lore": "§7The highest honor of Potato Town, radiating Obsidian and Thunderstone light",
+  "potato.curio.trophy_star.name": "§d§l✦ Rangil Glory Crystal",
+  "potato.curio.trophy_star.lore": "§7The highest honor of Rangil Town, radiating Obsidian and Thunderstone light",
   "potato.curio.trophy_star.use": "§7Heirloom Keepsake · Display in an Item Frame; announces & grants a legendary title"
 }

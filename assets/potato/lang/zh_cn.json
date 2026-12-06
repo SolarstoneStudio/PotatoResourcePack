@@ -167,7 +167,7 @@
   "potato.buff.fishing": "渔歌专注（大鱼与传说率）",
   "potato.buff.mining": "矿脉直觉（晶球掉落率）",
   "potato.buff.forage": "山野敏锐（野外采集率）",
-  "potato.machine.isprinkler.name": "§d✦ 铱制洒水器",
+  "potato.machine.isprinkler.name": "§d✦ 曜雷洒水器",
   "potato.machine.isprinkler.lore": "§7融汇深层曜石晶核与雷鸣石锻造，自动湿润周围 7×7 耕地",
   "potato.machine.seedmaker.name": "§a种子提取机",
   "potato.machine.seedmaker.lore": "§7镶嵌孔雀石的精密育种箱，把成熟作物提纯成高阶拌肥种子",
@@ -178,7 +178,7 @@
   "potato.curio.mine_pack.name": "§e矿洞速通补给包",
   "potato.curio.mine_pack.lore": "§7白砾打包的下矿行囊，内含金星矿工便当×2、万象晶球×1、火把×32 与金苹果",
   "potato.curio.mine_pack.use": "§e拿在主手右键拆开领取全部补给（消耗品）",
-  "potato.curio.lucky_charm.name": "§a✦ 星露祈福护符",
+  "potato.curio.lucky_charm.name": "§a✦ 星芒祈福护符",
   "potato.curio.lucky_charm.lore": "§7镶着星纹石碎片的温润玉牌，让今天一整天手气更顺",
   "potato.curio.lucky_charm.use": "§e拿在主手右键祈福：今日作物/钓鱼出星率与晶球运势额外提升（消耗品）",
   "potato.curio.trophy_potato.name": "§6§l★ 纯金土豆奖杯",
@@ -187,7 +187,7 @@
   "potato.curio.trophy_fish.name": "§b§l★ 沧海鱼王奖杯",
   "potato.curio.trophy_fish.lore": "§7以霜心石与星纹石雕琢的跃浪银鱼杯，栩栩如生",
   "potato.curio.trophy_fish.use": "§7典藏纪念品 · 可放入物品展示框陈列，首次购入解锁专属称号",
-  "potato.curio.trophy_star.name": "§d§l✦ 星露丰碑水晶",
-  "potato.curio.trophy_star.lore": "§7凝聚深渊曜石与雷鸣石之光的小镇最高荣誉纪念碑",
+  "potato.curio.trophy_star.name": "§d§l✦ 兰希荣光水晶碑",
+  "potato.curio.trophy_star.lore": "§7凝聚深渊曜石与雷鸣石之光的兰希镇最高荣誉纪念碑",
   "potato.curio.trophy_star.use": "§7传世典藏 · 可放入物品展示框陈列，首次购入全服庆贺并解锁传奇称号"
 }
